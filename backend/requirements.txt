@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pydantic
+pydantic-settings
+python-multipart
+pyjwt
+bcrypt
+firebase-admin
+google-cloud-firestore

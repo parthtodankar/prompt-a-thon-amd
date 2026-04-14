@@ -1,0 +1,66 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+@theme {
+  --color-primary: #F26122;
+  --color-on-primary: #FFFFFF;
+  --color-primary-container: #FFDBCC;
+  --color-on-primary-container: #3A1000;
+  
+  --color-secondary: #008080;
+  --color-on-secondary: #FFFFFF;
+  --color-secondary-container: #CCE5E5;
+  --color-on-secondary-container: #003333;
+  
+  --color-tertiary: #D81B60;
+  --color-on-tertiary: #FFFFFF;
+  --color-tertiary-container: #F8D8E5;
+  --color-on-tertiary-container: #3A0015;
+  
+  --color-error: #a73b21;
+  --color-on-error: #fff7f6;
+  --color-error-container: #fd795a;
+  --color-on-error-container: #6e1400;
+  
+  --color-background: #f8faf9;
+  --color-on-background: #2d3433;
+  --color-surface: #f8faf9;
+  --color-on-surface: #2d3433;
+  --color-surface-container-low: #f0f4f3;
+  --color-surface-container: #eaefee;
+  --color-surface-container-high: #e4e9e8;
+  --color-surface-container-highest: #dde4e3;
+  --color-surface-container-lowest: #ffffff;
+  
+  --color-outline: #757c7b;
+  --color-outline-variant: #acb3b2;
+
+  --font-display: 'Manrope', sans-serif;
+  --font-body: 'Inter', sans-serif;
+
+  --shadow-ambient: 0 12px 32px -4px rgba(45, 52, 51, 0.06);
+}
+
+@layer base {
+  body {
+    @apply bg-background text-on-background font-body antialiased;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display;
+  }
+}
+
+@layer utilities {
+  .glass-panel {
+    @apply bg-surface/70 backdrop-blur-md border border-outline-variant/15;
+  }
+  
+  .gem-gradient {
+    background: linear-gradient(45deg, var(--color-primary), var(--color-primary-container));
+  }
+  
+  .ring-gradient {
+    stroke: url(#ring-gradient);
+  }
+}
